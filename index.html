@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architekti v Brně – Ateliér Šafránek &amp; Kolářová</title>
+<meta name="description" content="Ateliér Šafránek &amp; Kolářová, Údolní 33, Brno. Rodinné domy, rekonstrukce bytů a chalup, interiéry a menší veřejné stavby – od studie přes stavební povolení po autorský dozor. Úvodní konzultace zdarma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --ink:#141414;
+  --graphite:#5C5D58;
+  --concrete:#E7E6E2;
+  --line:#D6D5D0;
+  --green:#1F4D3A;
+  --white:#FFFFFF;
+  --dark:#111111;
+  --pad:clamp(20px,7.6vw,110px);
+  --hh:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;accent-color:var(--green)}
+body{margin:0;background:var(--white);color:var(--ink);font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:1.0625rem;line-height:1.55;font-weight:400;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:400;line-height:1.15;letter-spacing:-0.015em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+::selection{background:var(--green);color:#fff}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 16px;z-index:100}
+.skip:focus{left:12px;top:12px}
+
+/* Header */
+.site-header{position:fixed;inset:0 0 auto 0;height:var(--hh);z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 var(--pad);background:var(--white);color:var(--ink);border-bottom:1px solid var(--line);transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.site-header.is-over{background:transparent;color:#fff;border-color:transparent}
+.brand{text-decoration:none;font-size:1.25rem;letter-spacing:-0.02em;white-space:nowrap;line-height:1;display:inline-flex;align-items:center;min-height:44px}
+.brand b{font-weight:600}
+.brand span{font-weight:300}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.4vw,38px)}
+.nav a{text-decoration:none;font-size:1rem;font-weight:500;padding:10px 0;border-bottom:1px solid transparent;transition:border-color .2s ease,color .2s ease}
+.nav a:hover,.nav a[aria-current="page"]{border-bottom-color:currentColor}
+.nav .tel{font-weight:400;display:inline-flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.menu-btn{display:none;background:none;border:0;color:inherit;font:inherit;font-weight:500;min-height:44px;min-width:44px;padding:0;cursor:pointer;align-items:center;gap:10px}
+.menu-btn svg{width:26px;height:26px}
+
+/* Pages */
+main{display:block}
+.page{padding-top:var(--hh)}
+.page[data-page="uvod"]{padding-top:0}
+html.js .page:not(.is-active){display:none}
+
+/* Hero */
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;color:#fff;overflow:hidden;background:#2a2a28}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.2) contrast(1.03)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,.74) 0%,rgba(10,10,10,.38) 45%,rgba(10,10,10,.14) 70%,rgba(10,10,10,.45) 100%)}
+.hero__body{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(40px,8vh,84px);z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:24px 32px;flex-wrap:wrap}
+.hero h1{font-size:clamp(2.05rem,3.6vw + .4rem,3.5rem);line-height:1.1;max-width:17em}
+.hero__sub{margin-top:18px;font-size:1.125rem;font-weight:300;max-width:40ch}
+.hero__link{display:inline-flex;align-items:center;gap:12px;font-size:1.125rem;font-weight:500;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;min-height:44px;transition:opacity .2s ease}
+.hero__link:hover{opacity:.8}
+.hero__link svg{width:34px;height:14px}
+
+/* Statement */
+.statement{background:var(--dark);color:#fff;padding:clamp(88px,11vw,160px) var(--pad);display:grid;grid-template-columns:1fr 3fr;gap:32px}
+.statement h2{font-size:1rem;font-weight:600;letter-spacing:0;padding-top:.9em}
+.statement p.big{font-size:clamp(1.7rem,3.3vw,3.15rem);font-weight:300;line-height:1.3;letter-spacing:-0.015em;max-width:22em}
+.statement p.big a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;transition:color .2s ease}
+.statement p.big a:hover{color:#B9CFC3}
+.statement .small{margin-top:48px;max-width:52ch;color:#CFCFCB;font-weight:300;font-size:1.0625rem}
+.statement .small a{color:#fff;text-underline-offset:.2em}
+
+/* Index of projects */
+.index{padding:clamp(80px,9vw,140px) var(--pad) clamp(48px,5vw,72px)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.6rem,2.5vw,2.4rem)}
+.textlink{font-weight:500;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;display:inline-flex;align-items:center;min-height:44px;transition:color .2s ease}
+.textlink:hover{color:var(--green)}
+.index ul{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.index__row{display:grid;grid-template-columns:1fr 15rem 9rem 4rem;gap:24px;align-items:baseline;padding:26px 0;border-top:1px solid var(--line);text-decoration:none;transition:color .2s ease}
+.index__name{font-size:clamp(1.35rem,2.4vw,2.25rem);line-height:1.15;letter-spacing:-0.015em}
+.index__meta{color:var(--graphite);font-variant-numeric:tabular-nums}
+.index__row:hover .index__name{color:var(--green)}
+.index__year{text-align:right}
+
+/* Services home */
+.kinds{padding:clamp(48px,5vw,72px) var(--pad) clamp(80px,9vw,140px)}
+.kinds__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.kinds__grid div{border-top:1px solid var(--ink);padding-top:20px}
+.kinds h3{font-size:1.3rem;font-weight:500;margin-bottom:12px}
+.kinds p{color:var(--graphite);font-size:1rem}
+.kinds .textlink{margin-top:36px}
+
+/* Consult split */
+.consult{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:var(--concrete)}
+.consult__img{min-height:520px;position:relative;background:#cfcdc7}
+.consult__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.2) contrast(1.03)}
+.consult__text{padding:clamp(56px,7vw,120px) var(--pad) clamp(56px,7vw,120px) clamp(32px,5vw,80px);display:flex;flex-direction:column;justify-content:center}
+.consult h2{font-size:clamp(1.8rem,3vw,2.8rem);margin-bottom:22px}
+.consult p{max-width:44ch;margin-bottom:14px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;background:var(--green);color:#fff;text-decoration:none;font-weight:500;font-size:1rem;border:0;border-radius:2px;cursor:pointer;font-family:inherit;transition:background-color .2s ease}
+.btn:hover{background:#163a2b}
+.quiet{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-variant-numeric:tabular-nums;transition:color .2s ease}
+.quiet:hover{color:var(--green)}
+.quiet svg{width:18px;height:18px;flex:none}
+.projects-cta{border-top:1px solid var(--line);padding-top:40px}
+.projects-cta p{max-width:44ch}
+
+/* Subpage header */
+.phead{padding:clamp(64px,8vw,120px) var(--pad) clamp(40px,5vw,72px);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end}
+.phead h1{font-size:clamp(2.3rem,4.4vw,4rem);line-height:1.05;letter-spacing:-0.02em}
+.lead{font-size:clamp(1.125rem,1.3vw,1.3rem);font-weight:300;max-width:40ch;color:var(--ink)}
+.wide-img{margin:0 var(--pad);aspect-ratio:21/9;overflow:hidden;background:var(--concrete)}
+.wide-img img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2) contrast(1.03)}
+.wide-img--empty{display:flex;align-items:flex-end;padding:24px 26px;color:var(--graphite);font-size:.9375rem;aspect-ratio:3/1}
+
+/* Projects page */
+.projects{padding:clamp(24px,3vw,40px) var(--pad) clamp(80px,9vw,140px)}
+.project{padding:56px 0 72px;border-top:1px solid var(--line);scroll-margin-top:calc(var(--hh) + 16px)}
+.project__head{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px}
+.project h2{font-size:clamp(1.6rem,2.6vw,2.5rem)}
+.facts{margin:0;display:grid;grid-template-columns:repeat(3,auto);gap:12px 40px;justify-content:start;align-content:start}
+.facts dt{color:var(--graphite);font-size:.9375rem}
+.facts dd{margin:2px 0 0;font-variant-numeric:tabular-nums}
+.ph{color:var(--graphite);margin-top:22px}
+.frame{margin:0;aspect-ratio:2/1;background:var(--concrete);display:flex;align-items:flex-end;padding:20px 22px;color:var(--graphite);font-size:.9375rem}
+.frames{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.frames .frame:last-child{aspect-ratio:auto}
+
+/* Services page */
+.types{padding:clamp(72px,8vw,120px) var(--pad);display:grid;grid-template-columns:repeat(2,1fr);gap:56px 64px}
+.types article{border-top:1px solid var(--ink);padding-top:22px}
+.types h2{font-size:clamp(1.45rem,2vw,1.9rem);margin-bottom:14px}
+.types p{max-width:48ch;color:var(--graphite)}
+.process{background:var(--dark);color:#fff;padding:clamp(80px,9vw,140px) var(--pad)}
+.process > h2{font-size:clamp(1.8rem,3vw,2.8rem);margin-bottom:56px;max-width:18em}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid #4a4a48;padding-top:22px}
+.steps li::before{content:counter(s);display:block;font-size:2.4rem;font-weight:300;line-height:1;margin-bottom:28px;font-variant-numeric:tabular-nums}
+.steps h3{font-size:1.25rem;font-weight:500;margin-bottom:10px}
+.steps p{color:#CFCFCB;font-size:1rem}
+.price{padding:clamp(72px,8vw,120px) var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.price h2{font-size:clamp(1.6rem,2.5vw,2.4rem)}
+.price p{max-width:46ch;margin-bottom:12px}
+
+/* Atelier page */
+.people{padding:clamp(72px,8vw,120px) var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:56px 64px}
+.person{border-top:1px solid var(--ink);padding-top:22px}
+.person h2{font-size:clamp(1.6rem,2.5vw,2.4rem);margin-bottom:10px}
+.person p{color:var(--graphite)}
+.about{padding:0 var(--pad) clamp(80px,9vw,140px);display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.about h2{font-size:clamp(1.6rem,2.5vw,2.4rem)}
+.about p{max-width:50ch;margin-bottom:14px}
+
+/* Contact */
+.contact{padding:clamp(24px,3vw,40px) var(--pad) clamp(80px,9vw,140px);display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,96px)}
+.contact h2{font-size:1.25rem;font-weight:500;margin-bottom:10px}
+.contact .form-title{font-size:clamp(1.5rem,2.2vw,2rem);font-weight:400;margin-bottom:28px}
+.cblock{border-top:1px solid var(--line);padding:22px 0 26px}
+.cblock p{margin-bottom:4px}
+.cblock .big{font-size:clamp(1.4rem,2vw,1.8rem);font-variant-numeric:tabular-nums;text-decoration:none;overflow-wrap:anywhere}
+.cblock .big--mail{font-size:clamp(1.15rem,1.6vw,1.5rem)}
+.cblock .big:hover{color:var(--green)}
+.small{font-size:.9375rem;color:var(--graphite)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px;align-content:start}
+form .full{grid-column:1/-1}
+label{display:block;font-size:.9375rem;font-weight:500;margin-bottom:6px}
+.opt{font-weight:400;color:var(--graphite)}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1px solid #A9A8A2;border-radius:0;padding:12px 14px;min-height:48px;transition:border-color .2s ease}
+textarea{min-height:170px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--green);outline:2px solid var(--green);outline-offset:0}
+.form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.form-foot a{font-size:.9375rem;color:var(--graphite);text-underline-offset:.2em}
+.thanks{grid-column:1/-1;border-top:1px solid var(--ink);padding-top:22px}
+.thanks h2{font-size:1.6rem;margin-bottom:10px}
+
+/* Legal */
+.legal{padding:clamp(24px,3vw,40px) var(--pad) clamp(80px,9vw,140px);display:grid;grid-template-columns:1fr 2fr;gap:32px}
+.legal nav ul{list-style:none;padding:0;margin:0;position:sticky;top:calc(var(--hh) + 24px);border-top:1px solid var(--line);padding-top:16px}
+.legal nav a{display:block;padding:6px 0;color:var(--graphite);text-decoration:none;transition:color .2s ease}
+.legal nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
+.legal section{border-top:1px solid var(--line);padding:26px 0 34px;max-width:68ch;scroll-margin-top:calc(var(--hh) + 16px)}
+.legal h2{font-size:1.45rem;margin-bottom:14px}
+.legal p,.legal li{margin-bottom:10px}
+.legal ul.list{padding-left:1.1em;margin:0}
+
+/* Footer */
+.site-footer{background:var(--dark);color:#E8E8E4;padding:clamp(64px,7vw,100px) var(--pad) 32px;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.4fr;gap:40px}
+.site-footer .brand{color:#fff;margin-bottom:14px}
+.site-footer h2{font-size:.9375rem;font-weight:600;margin-bottom:12px;color:#fff;letter-spacing:0}
+.site-footer p{margin-bottom:6px;color:#CFCFCB}
+.site-footer a{color:#fff;text-decoration:none;transition:color .2s ease}
+.site-footer a:hover{color:#B9CFC3;text-decoration:underline;text-underline-offset:.2em}
+.foot-nav ul{list-style:none;padding:0;margin:0}
+.foot-nav li a{display:inline-flex;min-height:36px;align-items:center}
+.foot-nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:.2em}
+.foot-bottom{margin-top:64px;padding-top:22px;border-top:1px solid #333;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.9375rem;color:#B5B5B0}
+.foot-bottom a{color:#E8E8E4}
+
+/* Responsive */
+@media (max-width:1100px){
+  .index__row{grid-template-columns:1fr 12rem 4rem}
+  .index__type{display:none}
+  .kinds__grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex}
+  .nav{display:none;position:fixed;top:var(--hh);left:0;right:0;bottom:0;background:var(--white);color:var(--ink);flex-direction:column;align-items:flex-start;gap:0;padding:24px var(--pad);overflow:auto}
+  .nav.is-open{display:flex}
+  .nav a{font-size:1.6rem;font-weight:400;padding:12px 0;border:0}
+  .nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:.2em}
+  .nav .tel{margin-top:20px;font-size:1.2rem}
+  .site-header.menu-open{background:var(--white);color:var(--ink);border-color:var(--line)}
+  .statement{grid-template-columns:1fr}
+  .statement h2{padding-top:0}
+  .consult{grid-template-columns:1fr}
+  .consult__img{min-height:0;aspect-ratio:4/3}
+  .consult__text{padding:56px var(--pad)}
+  .phead,.project__head,.price,.about,.legal{grid-template-columns:1fr}
+  .types,.people{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .legal nav{display:none}
+  .wide-img{aspect-ratio:3/2}
+  .wide-img--empty{aspect-ratio:2/1}
+}
+@media (max-width:600px){
+  :root{--hh:64px}
+  .brand{font-size:1.1rem}
+  .index__row{grid-template-columns:1fr auto;gap:6px 16px;padding:22px 0}
+  .index__place{grid-column:1;grid-row:2}
+  .index__year{grid-row:1/3;grid-column:2;align-self:start;padding-top:.3em}
+  .kinds__grid,.steps{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .frames{grid-template-columns:1fr}
+  .frame{aspect-ratio:3/2}
+  .frames .frame:last-child{display:none}
+  form{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero__body{bottom:36px}
+  .wide-img--empty{aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+<style>html,body{overflow-x:clip}</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<style id="doplnek-3d">
+
+.sunstudy{background:var(--concrete);padding:clamp(80px,9vw,140px) var(--pad);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sunstudy h2{font-size:clamp(1.8rem,3vw,2.8rem);line-height:1.1;text-wrap:balance;margin-bottom:20px}
+.sunstudy .sun-txt p{max-width:44ch;color:var(--graphite);text-wrap:pretty}
+.sunstudy .sun-note{font-size:.9rem;margin-top:14px}
+.sun-ctrl{margin-top:32px;display:grid;gap:14px}
+.sun-dates{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--ink);width:max-content;max-width:100%}
+.sun-dates button,.sun-play{font:inherit;font-size:.95rem;min-height:44px;padding:0 16px;border:0;background:transparent;color:var(--ink);cursor:pointer;transition:background-color .2s ease,color .2s ease}
+.sun-dates button + button{border-left:1px solid var(--ink)}
+.sun-dates button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.sun-dates button:hover:not([aria-pressed="true"]){background:rgba(0,0,0,.06)}
+.sun-time{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px}
+.sun-time label{font-weight:600;font-size:.95rem}
+.sun-time input{width:100%;accent-color:var(--green);min-height:44px}
+.sun-play{border:1px solid var(--ink)}
+.sun-play:hover{background:var(--ink);color:#fff}
+.sun-ctrl :focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.sun-out{font-variant-numeric:tabular-nums;font-size:.95rem;color:var(--ink);min-height:1.5em}
+.sun-stage{position:relative;aspect-ratio:4/3;background:radial-gradient(closest-side,rgba(255,255,255,calc(.15 + var(--den,1)*.5)),rgba(255,255,255,0))}
+.sun-stage canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y;opacity:0;transition:opacity .7s ease}
+.sunstudy.is-ready .sun-stage canvas{opacity:1}
+.sun-stage canvas:active{cursor:grabbing}
+.sun-hint{position:absolute;left:14px;bottom:12px;margin:0;font-size:.8rem;color:var(--graphite);pointer-events:none;transition:opacity .3s ease}
+.sunstudy.is-touched .sun-hint{opacity:0}
+.sunstudy.is-failed{display:none}
+@media (max-width:900px){.sunstudy{grid-template-columns:1fr}.sun-time{grid-template-columns:auto 1fr}.sun-play{grid-column:1/-1;justify-self:start}}
+
+</style>
+<style id="ukazka-css">
+.ukazka-pruh{position:relative;z-index:2147483000;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 14px;margin:0;padding:8px 16px;background:#0b0b0c;color:#e4e4e7;font:500 13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;text-align:center}
+.ukazka-pruh a{color:#5eeaa0;text-decoration:underline;text-underline-offset:3px}
+.ukazka-pruh a:hover{color:#fff}
+.ukazka-pruh a:focus-visible{outline:2px solid #5eeaa0;outline-offset:2px}
+.ukazka-toast{position:fixed;left:50%;bottom:24px;z-index:2147483001;max-width:min(92vw,420px);padding:12px 16px;border-radius:10px;background:#0b0b0c;color:#f4f4f5;font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3);transform:translate(-50%,12px);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.ukazka-toast.is-on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="ukazka-pruh" role="note"><span>Ukázkový web smyšlené firmy – jména, adresy i kontakty jsou vymyšlené.</span><a href="https://ondrejskovajsa.cz/#prace">← Zpět na portfolio</a></div>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#/" aria-label="Ateliér Šafránek &amp; Kolářová – úvod"><b>Šafránek</b>&nbsp;&amp;&nbsp;<span>Kolářová</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="hlavni-menu">
+    <span class="menu-label">Menu</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+  </button>
+  <nav class="nav" id="hlavni-menu" aria-label="Hlavní navigace">
+    <a href="#/projekty">Projekty</a>
+    <a href="#/sluzby">Služby</a>
+    <a href="#/atelier">Ateliér</a>
+    <a href="#/kontakt">Kontakt</a>
+    <a class="tel" href="tel:+420541220316"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.250.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>541 220 316</a>
+  </nav>
+</header>
+
+<main id="obsah">
+
+<!-- ÚVOD -->
+<div class="page is-active" data-page="uvod" data-title="Architekti v Brně">
+  <section class="hero" aria-labelledby="uvod-h1">
+    <img src="img/01-46246f.webp" alt="Architektonické výkresy a psací potřeby na pracovním stole" width="2400" height="1500">
+    <div class="hero__body">
+      <div>
+        <h1 id="uvod-h1" tabindex="-1">Navrhujeme rodinné domy, rekonstrukce a&nbsp;interiéry</h1>
+        <p class="hero__sub">Architektonický ateliér Víta Šafránka a&nbsp;Hany Kolářové, Údolní 33, Brno</p>
+      </div>
+      <a class="hero__link" href="#/projekty">Prohlédnout projekty<svg viewBox="0 0 34 14" aria-hidden="true"><path d="M0 7h32M26 1l6 6-6 6" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+    </div>
+  </section>
+
+  <section class="statement" aria-labelledby="jak-h">
+    <h2 id="jak-h">Jak pracujeme</h2>
+    <div>
+      <p class="big">Vedeme projekt od první <a href="#/sluzby">studie</a> přes <a href="#/sluzby">stavební povolení</a> až po <a href="#/sluzby">autorský dozor</a> na&nbsp;stavbě.</p>
+      <p class="small">Ateliér vedou dva autorizovaní architekti České komory architektů, Ing.&nbsp;arch. Vít Šafránek a&nbsp;Ing.&nbsp;arch. Hana Kolářová. <a href="#/atelier">Více o&nbsp;ateliéru</a></p>
+    </div>
+  </section>
+
+  <section class="sunstudy" aria-labelledby="slunce-h" data-sun-model>
+    <div class="sun-txt">
+      <h2 id="slunce-h">Hmota domu a&nbsp;slunce</h2>
+      <p>Pracovní model rodinného domu ve svahu. Vyberte den v&nbsp;roce a&nbsp;posuňte čas – stíny odpovídají skutečné poloze slunce nad Brnem. Model otočíte tažením.</p>
+      <div class="sun-ctrl">
+        <div class="sun-dates" role="group" aria-label="Den v roce">
+          <button type="button" data-datum="3-21" aria-pressed="false">21. března</button>
+          <button type="button" data-datum="6-21" aria-pressed="true">21. června</button>
+          <button type="button" data-datum="12-21" aria-pressed="false">21. prosince</button>
+        </div>
+        <div class="sun-time">
+          <label for="sun-cas">Čas</label>
+          <input id="sun-cas" type="range" min="4" max="22" step="0.25" value="16" data-cas>
+          <button type="button" class="sun-play" data-prehrat>Přehrát den</button>
+        </div>
+        <p class="sun-out" data-vystup></p>
+      </div>
+      <p class="sun-note">Ilustrační model, ne konkrétní projekt ateliéru.</p>
+    </div>
+    <div class="sun-stage">
+      <canvas tabindex="0" role="img" aria-label="3D pracovní model rodinného domu se stíny podle zvoleného data a času"></canvas>
+      <p class="sun-hint">Otočte model tažením</p>
+    </div>
+  </section>
+
+  <section class="index" aria-labelledby="proj-h">
+    <div class="sec-head">
+      <h2 id="proj-h">Dokončené projekty</h2>
+      <a class="textlink" href="#/projekty">Přehled projektů</a>
+    </div>
+    <ul>
+      <li><a class="index__row" href="#/projekty/kavarna"><span class="index__name">Interiér kavárny na Kounicově</span><span class="index__meta index__place">Brno</span><span class="index__meta index__type">Interiér</span><span class="index__meta index__year">2024</span></a></li>
+      <li><a class="index__row" href="#/projekty/vranov"><span class="index__name">Rodinný dům ve Vranově</span><span class="index__meta index__place">Vranov u&nbsp;Brna</span><span class="index__meta index__type">Rodinný dům</span><span class="index__meta index__year">2023</span></a></li>
+      <li><a class="index__row" href="#/projekty/pavlov"><span class="index__name">Rekonstrukce chalupy</span><span class="index__meta index__place">Pavlov u&nbsp;Ledče</span><span class="index__meta index__type">Rekonstrukce</span><span class="index__meta index__year">2022</span></a></li>
+      <li><a class="index__row" href="#/projekty/rudka"><span class="index__name">Přestavba fary</span><span class="index__meta index__place">Rudka</span><span class="index__meta index__type">Veřejná stavba</span><span class="index__meta index__year">2021</span></a></li>
+    </ul>
+  </section>
+
+  <section class="kinds" aria-labelledby="co-h">
+    <div class="sec-head"><h2 id="co-h">Co navrhujeme</h2></div>
+    <div class="kinds__grid">
+      <div><h3>Rodinné domy</h3><p>Novostavby od první úvahy nad pozemkem po kolaudaci.</p></div>
+      <div><h3>Rekonstrukce bytů a&nbsp;chalup</h3><p>Nové dispozice bytů a&nbsp;obnova venkovských stavení.</p></div>
+      <div><h3>Interiéry</h3><p>Byty, domy i&nbsp;provozovny, jako je kavárna na Kounicově.</p></div>
+      <div><h3>Menší veřejné stavby</h3><p>Například přestavba fary v&nbsp;Rudce.</p></div>
+    </div>
+    <a class="textlink" href="#/sluzby">Služby a&nbsp;průběh projektu</a>
+  </section>
+
+  <section class="consult" aria-labelledby="konz-h">
+    <div class="consult__img">
+      <img src="img/02-2aa0c7.webp" alt="Rýsovací pomůcky na výkresech" width="1200" height="1400" loading="lazy">
+    </div>
+    <div class="consult__text">
+      <h2 id="konz-h">Úvodní konzultace je zdarma</h2>
+      <p>Popište nám, co plánujete – novostavbu, rekonstrukci nebo interiér. Na první schůzce probereme pozemek či stávající stavbu, vaše představy a&nbsp;další postup.</p>
+      <p>Ateliér najdete na Údolní 33 v&nbsp;Brně.</p>
+      <div class="actions">
+        <a class="btn" href="#/kontakt">Napsat o&nbsp;svém záměru</a>
+        <a class="quiet" href="tel:+420541220316"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Zavolat 541 220 316</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PROJEKTY -->
+<div class="page" data-page="projekty" data-title="Projekty">
+  <header class="phead">
+    <h1 tabindex="-1">Projekty</h1>
+    <p class="lead">Dokončené stavby a&nbsp;interiéry z&nbsp;let 2021–2024, od nejnovějších.</p>
+  </header>
+
+  <div class="projects">
+    <article class="project" id="projekt-kavarna" aria-labelledby="p-kavarna">
+      <div class="project__head">
+        <h2 id="p-kavarna">Interiér kavárny na Kounicově</h2>
+        <div>
+          <dl class="facts">
+            <div><dt>Místo</dt><dd>Kounicova, Brno</dd></div>
+            <div><dt>Dokončeno</dt><dd>2024</dd></div>
+            <div><dt>Typ</dt><dd>Interiér</dd></div>
+          </dl>
+          <p class="ph">[Krátký popis projektu: zadání, rozsah naší práce, použité materiály.]</p>
+        </div>
+      </div>
+      <div class="frames">
+        <figure class="frame"><figcaption>Sem patří hlavní fotografie interiéru kavárny</figcaption></figure>
+        <figure class="frame"><figcaption>Sem patří detail</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="projekt-vranov" aria-labelledby="p-vranov">
+      <div class="project__head">
+        <h2 id="p-vranov">Rodinný dům ve Vranově u&nbsp;Brna</h2>
+        <div>
+          <dl class="facts">
+            <div><dt>Místo</dt><dd>Vranov u&nbsp;Brna</dd></div>
+            <div><dt>Dokončeno</dt><dd>2023</dd></div>
+            <div><dt>Typ</dt><dd>Rodinný dům</dd></div>
+          </dl>
+          <p class="ph">[Krátký popis projektu: pozemek, dispozice, materiály, rozsah naší práce.]</p>
+        </div>
+      </div>
+      <div class="frames">
+        <figure class="frame"><figcaption>Sem patří fotografie domu ve Vranově</figcaption></figure>
+        <figure class="frame"><figcaption>Sem patří interiér nebo detail</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="projekt-pavlov" aria-labelledby="p-pavlov">
+      <div class="project__head">
+        <h2 id="p-pavlov">Rekonstrukce chalupy v&nbsp;Pavlově u&nbsp;Ledče</h2>
+        <div>
+          <dl class="facts">
+            <div><dt>Místo</dt><dd>Pavlov u&nbsp;Ledče</dd></div>
+            <div><dt>Dokončeno</dt><dd>2022</dd></div>
+            <div><dt>Typ</dt><dd>Rekonstrukce</dd></div>
+          </dl>
+          <p class="ph">[Krátký popis projektu: původní stav, co se zachovalo, co je nové.]</p>
+        </div>
+      </div>
+      <div class="frames">
+        <figure class="frame"><figcaption>Sem patří fotografie chalupy po rekonstrukci</figcaption></figure>
+        <figure class="frame"><figcaption>Sem patří stav před rekonstrukcí</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="projekt-rudka" aria-labelledby="p-rudka">
+      <div class="project__head">
+        <h2 id="p-rudka">Přestavba fary v&nbsp;Rudce</h2>
+        <div>
+          <dl class="facts">
+            <div><dt>Místo</dt><dd>Rudka</dd></div>
+            <div><dt>Dokončeno</dt><dd>2021</dd></div>
+            <div><dt>Typ</dt><dd>Veřejná stavba</dd></div>
+          </dl>
+          <p class="ph">[Krátký popis projektu: zadání, nové využití budovy, rozsah naší práce.]</p>
+        </div>
+      </div>
+      <div class="frames">
+        <figure class="frame"><figcaption>Sem patří fotografie fary po přestavbě</figcaption></figure>
+        <figure class="frame"><figcaption>Sem patří detail nebo interiér</figcaption></figure>
+      </div>
+    </article>
+
+    <div class="actions projects-cta">
+      <p>Chystáte podobnou stavbu? Úvodní konzultace je zdarma.</p>
+      <a class="btn" href="#/kontakt">Popsat svůj záměr</a>
+    </div>
+  </div>
+</div>
+
+<!-- SLUŽBY -->
+<div class="page" data-page="sluzby" data-title="Služby">
+  <header class="phead">
+    <h1 tabindex="-1">Služby</h1>
+    <p class="lead">Navrhujeme stavby a&nbsp;interiéry a&nbsp;vedeme je od studie přes stavební povolení až po autorský dozor.</p>
+  </header>
+  <figure class="wide-img">
+    <img src="img/03-c800cb.webp" alt="Stavební výkres" width="2400" height="1030" loading="lazy">
+  </figure>
+
+  <section class="types" aria-label="Co navrhujeme">
+    <article>
+      <h2>Rodinné domy</h2>
+      <p>Navrhujeme novostavby rodinných domů. Vycházíme z&nbsp;pozemku, jeho orientace a&nbsp;okolní zástavby a&nbsp;z&nbsp;toho, jak chcete v&nbsp;domě žít.</p>
+    </article>
+    <article>
+      <h2>Rekonstrukce bytů a&nbsp;chalup</h2>
+      <p>Měníme dispozice bytů a&nbsp;obnovujeme chalupy. Než začneme kreslit, stavbu si prohlédneme a&nbsp;společně rozhodneme, co z&nbsp;ní zachovat.</p>
+    </article>
+    <article>
+      <h2>Interiéry</h2>
+      <p>Navrhujeme interiéry bytů, domů i&nbsp;provozoven – dispozici, vestavěný nábytek, materiály a&nbsp;osvětlení.</p>
+    </article>
+    <article>
+      <h2>Menší veřejné stavby</h2>
+      <p>Pracujeme i&nbsp;na menších veřejných stavbách a&nbsp;přestavbách. Příkladem je přestavba fary v&nbsp;Rudce dokončená v&nbsp;roce 2021.</p>
+    </article>
+  </section>
+
+  <section class="process" aria-labelledby="prubeh-h">
+    <h2 id="prubeh-h">Jak projekt probíhá</h2>
+    <ol class="steps">
+      <li><h3>Úvodní konzultace</h3><p>Probereme váš záměr, pozemek nebo stávající stavbu, rozpočet a&nbsp;termíny. Konzultace je zdarma.</p></li>
+      <li><h3>Studie</h3><p>Navrhneme dispozici, hmotu stavby a&nbsp;hlavní materiály. Studii s&nbsp;vámi upravujeme, dokud neodpovídá tomu, co potřebujete.</p></li>
+      <li><h3>Stavební povolení</h3><p>Zpracujeme dokumentaci pro povolení stavby a&nbsp;provedeme vás povolovacím řízením.</p></li>
+      <li><h3>Autorský dozor</h3><p>Během stavby dohlížíme, aby se stavělo podle projektu, a&nbsp;se stavební firmou řešíme otázky, které na stavbě vzniknou.</p></li>
+    </ol>
+  </section>
+
+  <section class="price" aria-labelledby="cena-h">
+    <h2 id="cena-h">Cena návrhu</h2>
+    <div>
+      <p>Cena závisí na velikosti a&nbsp;druhu stavby a&nbsp;na tom, které fáze projektu s&nbsp;námi chcete projít. Nabídku připravíme po úvodní konzultaci.</p>
+      <div class="actions">
+        <a class="btn" href="#/kontakt">Domluvit konzultaci</a>
+        <a class="quiet" href="mailto:studio@safranek-kolarova.cz">studio@safranek-kolarova.cz</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ATELIÉR -->
+<div class="page" data-page="atelier" data-title="Ateliér">
+  <header class="phead">
+    <h1 tabindex="-1">Ateliér</h1>
+    <p class="lead">Malá architektonická kancelář v&nbsp;Brně, kterou vedou dva autorizovaní architekti.</p>
+  </header>
+  <figure class="wide-img wide-img--empty">
+    <figcaption>Sem patří společná fotografie Víta Šafránka a&nbsp;Hany Kolářové nebo fotografie ateliéru na Údolní</figcaption>
+  </figure>
+
+  <section class="people" aria-label="Architekti">
+    <article class="person">
+      <h2>Ing.&nbsp;arch. Vít Šafránek</h2>
+      <p>Autorizovaný architekt České komory architektů, číslo autorizace [doplnit].</p>
+    </article>
+    <article class="person">
+      <h2>Ing.&nbsp;arch. Hana Kolářová</h2>
+      <p>Autorizovaná architektka České komory architektů, číslo autorizace [doplnit].</p>
+    </article>
+  </section>
+
+  <section class="about" aria-labelledby="atelier-co">
+    <h2 id="atelier-co">Projekt od začátku do konce</h2>
+    <div>
+      <p>Navrhujeme rodinné domy, rekonstrukce bytů a&nbsp;chalup, interiéry a&nbsp;menší veřejné stavby. Projekt vedeme od studie přes stavební povolení až po autorský dozor.</p>
+      <p>Autorizaci obou architektů si můžete ověřit v&nbsp;seznamu autorizovaných osob na <a href="https://www.cka.cz" rel="noopener">www.cka.cz</a>.</p>
+      <div class="actions">
+        <a class="btn" href="#/kontakt">Kontaktovat ateliér</a>
+        <a class="quiet" href="#/projekty">Dokončené projekty</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- KONTAKT -->
+<div class="page" data-page="kontakt" data-title="Kontakt">
+  <header class="phead">
+    <h1 tabindex="-1">Kontakt</h1>
+    <p class="lead">Napište nám, co plánujete. Ozveme se a&nbsp;domluvíme úvodní konzultaci, která je zdarma.</p>
+  </header>
+
+  <div class="contact">
+    <div>
+      <section class="cblock" aria-labelledby="k-tel">
+        <h2 id="k-tel">Telefon</h2>
+        <a class="big" href="tel:+420541220316">541 220 316</a>
+      </section>
+      <section class="cblock" aria-labelledby="k-mail">
+        <h2 id="k-mail">E-mail</h2>
+        <a class="big big--mail" href="mailto:studio@safranek-kolarova.cz">studio@safranek-kolarova.cz</a>
+      </section>
+      <section class="cblock" aria-labelledby="k-adr">
+        <h2 id="k-adr">Ateliér</h2>
+        <p>Údolní 33<br>602 00 Brno</p>
+        <a class="quiet" href="https://mapy.cz/zakladni?q=%C3%9Adoln%C3%AD%2033%2C%20Brno" rel="noopener" target="_blank">Otevřít v&nbsp;Mapy.cz</a>
+        <p class="small" style="margin-top:6px">Schůzku v&nbsp;ateliéru si prosím domluvte předem telefonem nebo e-mailem.</p>
+      </section>
+      <section class="cblock" aria-labelledby="k-prov">
+        <h2 id="k-prov">Provozovatel</h2>
+        <p class="small">[obchodní firma]<br>Sídlo: [sídlo]<br>IČO: [IČO]<br>[zápis v&nbsp;rejstříku]</p>
+      </section>
+    </div>
+
+    <div>
+      <h2 class="form-title">Popište svůj záměr</h2>
+      <form id="zamer-form" novalidate>
+        <div>
+          <label for="f-jmeno">Jméno a&nbsp;příjmení</label>
+          <input id="f-jmeno" name="jmeno" type="text" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="f-email">E-mail</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="f-tel">Telefon <span class="opt">(nepovinné)</span></label>
+          <input id="f-tel" name="telefon" type="tel" autocomplete="tel">
+        </div>
+        <div>
+          <label for="f-typ">Co plánujete</label>
+          <select id="f-typ" name="typ">
+            <option>Rodinný dům</option>
+            <option>Rekonstrukce bytu</option>
+            <option>Rekonstrukce chalupy</option>
+            <option>Interiér</option>
+            <option>Veřejná stavba</option>
+            <option>Něco jiného</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="f-misto">Místo stavby <span class="opt">(nepovinné)</span></label>
+          <input id="f-misto" name="misto" type="text">
+        </div>
+        <div class="full">
+          <label for="f-zprava">Váš záměr</label>
+          <textarea id="f-zprava" name="zprava" required placeholder="Např. velikost pozemku nebo bytu, co chcete změnit, kdy byste chtěli stavět."></textarea>
+        </div>
+        <div class="full form-foot">
+          <button class="btn" type="submit">Odeslat popis záměru</button>
+          <a href="#/osobni-udaje">Jak zpracováváme osobní údaje</a>
+        </div>
+      </form>
+      <div class="thanks" id="thanks" hidden role="status">
+        <h2>Děkujeme, zpráva je odeslaná</h2>
+        <p>Ozveme se vám e-mailem nebo telefonem a&nbsp;domluvíme termín úvodní konzultace.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- OCHRANA OSOBNÍCH ÚDAJŮ -->
+<div class="page" data-page="osobni-udaje" data-title="Ochrana osobních údajů">
+  <header class="phead">
+    <h1 tabindex="-1">Ochrana osobních údajů</h1>
+    <p class="lead">Jaké údaje od vás přes tento web získáváme, proč a&nbsp;jak dlouho je uchováváme.</p>
+  </header>
+  <div class="legal">
+    <nav aria-label="Obsah stránky">
+      <ul>
+        <li><a href="#/osobni-udaje/gd-1">Kdo údaje zpracovává</a></li>
+        <li><a href="#/osobni-udaje/gd-2">Jaké údaje a&nbsp;proč</a></li>
+        <li><a href="#/osobni-udaje/gd-3">Jak dlouho je uchováváme</a></li>
+        <li><a href="#/osobni-udaje/gd-4">Kdo k&nbsp;nim má přístup</a></li>
+        <li><a href="#/osobni-udaje/gd-5">Vaše práva</a></li>
+        <li><a href="#/osobni-udaje/gd-6">Cookies</a></li>
+      </ul>
+    </nav>
+    <div>
+      <section id="gd-1" aria-labelledby="gd-1-h">
+        <h2 id="gd-1-h">Kdo údaje zpracovává</h2>
+        <p>Správcem osobních údajů je [obchodní firma], sídlo [sídlo], IČO [IČO], [zápis v&nbsp;rejstříku], provozovatel Ateliéru Šafránek &amp; Kolářová, Údolní 33, 602 00 Brno.</p>
+        <p>V&nbsp;otázkách osobních údajů nás kontaktujte na <a href="mailto:studio@safranek-kolarova.cz">studio@safranek-kolarova.cz</a> nebo na telefonu <a href="tel:+420541220316">541 220 316</a>.</p>
+      </section>
+      <section id="gd-2" aria-labelledby="gd-2-h">
+        <h2 id="gd-2-h">Jaké údaje a&nbsp;proč</h2>
+        <p>Když nám napíšete přes formulář nebo e-mailem, zpracováváme jméno, e-mail, případně telefon, místo stavby a&nbsp;to, co nám o&nbsp;svém záměru napíšete.</p>
+        <ul class="list">
+          <li>Abychom vám odpověděli a&nbsp;připravili nabídku – jde o&nbsp;jednání před uzavřením smlouvy (čl. 6 odst. 1 písm. b GDPR), u&nbsp;obecných dotazů o&nbsp;náš oprávněný zájem odpovědět (písm. f).</li>
+          <li>Pokud spolu uzavřeme smlouvu, zpracováváme údaje k&nbsp;jejímu plnění (písm. b) a&nbsp;k&nbsp;vedení účetnictví, které nám ukládá zákon (písm. c).</li>
+        </ul>
+        <p>Formulář nevyžaduje žádný souhlas a&nbsp;údaje nepoužíváme k&nbsp;rozesílání reklamy.</p>
+      </section>
+      <section id="gd-3" aria-labelledby="gd-3-h">
+        <h2 id="gd-3-h">Jak dlouho údaje uchováváme</h2>
+        <p>Dotazy, ze kterých nevznikne zakázka, mažeme do 1 roku od poslední komunikace. Smlouvy a&nbsp;účetní doklady uchováváme 10 let, jak vyžadují daňové předpisy.</p>
+      </section>
+      <section id="gd-4" aria-labelledby="gd-4-h">
+        <h2 id="gd-4-h">Kdo k&nbsp;údajům má přístup</h2>
+        <p>Údaje nikomu neprodáváme. Technicky k&nbsp;nim má přístup poskytovatel webhostingu [poskytovatel hostingu] a&nbsp;poskytovatel e-mailu [poskytovatel e-mailu], kteří je zpracovávají jen pro nás. Údaje z&nbsp;formuláře nepředáváme mimo Evropskou unii.</p>
+      </section>
+      <section id="gd-5" aria-labelledby="gd-5-h">
+        <h2 id="gd-5-h">Vaše práva</h2>
+        <p>Máte právo požadovat přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování, přenesení údajů a&nbsp;vznést námitku proti zpracování založenému na oprávněném zájmu. Pokud by zpracování stálo na souhlasu, můžete ho kdykoli odvolat.</p>
+        <p>Stačí napsat na <a href="mailto:studio@safranek-kolarova.cz">studio@safranek-kolarova.cz</a>. Pokud nebudete s&nbsp;naší odpovědí spokojeni, můžete podat stížnost u&nbsp;Úřadu pro ochranu osobních údajů, <a href="https://www.uoou.gov.cz" rel="noopener">www.uoou.gov.cz</a>.</p>
+      </section>
+      <section id="gd-6" aria-labelledby="gd-6-h">
+        <h2 id="gd-6-h">Cookies</h2>
+        <p>Tento web nepoužívá cookies, analytické nástroje ani reklamní kódy a&nbsp;do vašeho prohlížeče nic neukládá. Proto po vás nežádáme souhlas s&nbsp;cookies.</p>
+        <p>Při načtení stránky se stahují:</p>
+        <ul class="list">
+          <li>písma z&nbsp;Google Fonts – společnost Google Ireland Ltd. přitom získá vaši IP adresu; Google může údaje zpracovávat i&nbsp;v&nbsp;USA v&nbsp;rámci rámce EU–USA pro ochranu osobních údajů,</li>
+          <li>skripty pro plynulé posouvání a&nbsp;animace (GSAP, Lenis) z&nbsp;CDN jsDelivr, která rovněž vidí vaši IP adresu.</li>
+        </ul>
+        <p>Mapu nevkládáme přímo do stránky. Odkaz „Otevřít v&nbsp;Mapy.cz“ vás přesměruje na web Seznam.cz, kde platí jeho pravidla.</p>
+      </section>
+      <p class="small">Platné od [datum účinnosti].</p>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div>
+      <a class="brand" href="#/" aria-label="Ateliér Šafránek &amp; Kolářová – úvod"><b>Šafránek</b>&nbsp;&amp;&nbsp;<span>Kolářová</span></a>
+      <p>Architektonický ateliér<br>Údolní 33, 602 00 Brno</p>
+    </div>
+    <nav class="foot-nav" aria-label="Navigace v patičce">
+      <h2>Stránky</h2>
+      <ul>
+        <li><a href="#/">Úvod</a></li>
+        <li><a href="#/projekty">Projekty</a></li>
+        <li><a href="#/sluzby">Služby</a></li>
+        <li><a href="#/atelier">Ateliér</a></li>
+        <li><a href="#/kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Kontakt</h2>
+      <p><a href="tel:+420541220316">541 220 316</a></p>
+      <p><a href="mailto:studio@safranek-kolarova.cz">studio@safranek-kolarova.cz</a></p>
+      <p>Schůzky po předchozí domluvě</p>
+    </div>
+    <div>
+      <h2>Provozovatel</h2>
+      <p>[obchodní firma]<br>Sídlo: [sídlo]<br>IČO: [IČO]<br>[zápis v&nbsp;rejstříku]</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Ateliér Šafránek &amp; Kolářová</span>
+    <a href="#/osobni-udaje">Ochrana osobních údajů</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var SITE = 'Ateliér Šafránek & Kolářová';
+  var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+  var header = document.querySelector('.site-header');
+  var hero = document.querySelector('.hero');
+  var nav = document.getElementById('hlavni-menu');
+  var menuBtn = document.querySelector('.menu-btn');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+  var lenis = null;
+  var current = 'uvod';
+
+  if (hasGsap) gsap.registerPlugin(ScrollTrigger);
+
+  if (!reduce && typeof window.Lenis !== 'undefined') {
+    lenis = new Lenis({ lerp: 0.1 });
+    if (hasGsap) {
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(function(t){ lenis.raf(t * 1000); });
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      (function raf(t){ lenis.raf(t); requestAnimationFrame(raf); })(0);
+    }
+  }
+
+  function scrollToY(y){
+    if (lenis) lenis.scrollTo(y, { immediate: true, force: true });
+    else window.scrollTo(0, y);
+  }
+
+  function updateHeader(){
+    var over = current === 'uvod' && hero && window.scrollY < hero.offsetHeight - header.offsetHeight;
+    header.classList.toggle('is-over', !!over && !header.classList.contains('menu-open'));
+  }
+
+  function closeMenu(){
+    nav.classList.remove('is-open');
+    header.classList.remove('menu-open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    if (lenis) lenis.start();
+    updateHeader();
+  }
+
+  menuBtn.addEventListener('click', function(){
+    var open = !nav.classList.contains('is-open');
+    nav.classList.toggle('is-open', open);
+    header.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (lenis) { open ? lenis.stop() : lenis.start(); }
+    updateHeader();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) { closeMenu(); menuBtn.focus(); }
+  });
+
+  function route(hash){
+    hash = typeof hash === 'string' ? hash : location.hash;
+    var parts = hash.replace(/^#\/?/, '').split('/');
+    var slug = parts[0] || 'uvod';
+    var page = pages.filter(function(p){ return p.dataset.page === slug; })[0];
+    if (!page) { page = pages[0]; slug = 'uvod'; parts = ['uvod']; }
+    current = slug;
+    pages.forEach(function(p){ p.classList.toggle('is-active', p === page); });
+
+    document.querySelectorAll('.nav a, .foot-nav a').forEach(function(a){
+      var s = a.getAttribute('href').replace(/^#\/?/, '').split('/')[0] || 'uvod';
+      if (s === slug && !a.classList.contains('tel')) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+
+    document.title = page.dataset.title + ' – ' + SITE;
+    closeMenu();
+    scrollToY(0);
+    var h1 = page.querySelector('h1');
+    if (h1) h1.focus({ preventScroll: true });
+
+    if (parts[1]) {
+      var target = document.getElementById('projekt-' + parts[1]) || document.getElementById(parts[1]);
+      if (target && page.contains(target)) {
+        var y = target.getBoundingClientRect().top + window.scrollY - header.offsetHeight - 8;
+        scrollToY(y);
+      }
+    }
+    updateHeader();
+    if (hasGsap) ScrollTrigger.refresh();
+  }
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#/"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    var href = a.getAttribute('href');
+    route(href);
+    try { history.pushState(null, '', href); } catch (err) {}
+  });
+  window.addEventListener('popstate', function(){ route(); });
+  window.addEventListener('hashchange', function(){ route(); });
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  window.addEventListener('resize', updateHeader);
+
+  // Formulář
+  var form = document.getElementById('zamer-form');
+  var thanks = document.getElementById('thanks');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    form.hidden = true;
+    thanks.hidden = false;
+    thanks.setAttribute('tabindex', '-1');
+    thanks.focus();
+  });
+
+  route();
+
+  // Pohyb: úvodní obrazovka a dva klidné momenty na úvodní stránce
+  if (hasGsap && !reduce) {
+    var tl = gsap.timeline({ defaults: { ease: 'power2.out' } });
+    tl.from('.hero img', { scale: 1.06, duration: 1.6 }, 0)
+      .from('.hero h1', { y: 28, opacity: 0, duration: 0.8 }, 0.15)
+      .from(['.hero__sub', '.hero__link'], { y: 16, opacity: 0, duration: 0.7 }, 0.35);
+
+    gsap.from('.statement .big', {
+      y: 24, opacity: 0, duration: 0.9, ease: 'power2.out',
+      scrollTrigger: { trigger: '.statement', start: 'top 75%', once: true }
+    });
+    gsap.from('.index__row', {
+      y: 16, opacity: 0, duration: 0.8, ease: 'power2.out', stagger: 0.08,
+      scrollTrigger: { trigger: '.index ul', start: 'top 80%', once: true }
+    });
+  }
+})();
+</script>
+
+<!-- Fotografie: Green Chameleon, CC0 (https://stocksnap.io/photo/writing-drawing-8Y0EDX4VP9) -->
+
+<!-- Ilustrační fotografie (Wikimedia Commons): Sergey Zolkin szolkin, CC0 (https://commons.wikimedia.org/wiki/File:Architectural_drawings_(Unsplash).jpg); Unknown authorUnknown author, Public domain (https://commons.wikimedia.org/wiki/File:File-20353.BL-East_Orange,_NJ–East_Orange_Improvements–Grove_Street_Bridge–Montclair_Branch_-1921-_(202dcbc2-1835-40ad-9240-152cfaf5dc29).jpg) -->
+<p class="photo-credits" style="margin:0;padding:10px 16px;font:12px/1.5 system-ui,sans-serif;color:inherit;opacity:.8;text-align:center">Ilustrační fotografie: Sergey Zolkin szolkin, CC0, Wikimedia Commons · Unknown authorUnknown author, Public domain, Wikimedia Commons</p>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+// Pracovní model rodinného domu (bílý papír na korkové desce) se studií oslunění.
+// Poloha slunce se počítá pro Brno (49,195° s. š., 16,608° v. d.) podle data a místního času.
+const LAT = 49.195, LON = 16.608;
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const box = document.querySelector("[data-sun-model]");
+if (box) init(box).catch((e) => { console.warn("model se nenačetl", e); box.classList.add("is-failed"); });
+
+function sunDir(month, day, clock) {
+  // den v roce, deklinace, časová rovnice, letní čas (duben–říjen)
+  const N = Math.round((Date.UTC(2026, month - 1, day) - Date.UTC(2026, 0, 0)) / 864e5);
+  const rad = Math.PI / 180;
+  const B = (360 / 365) * (N - 81) * rad;
+  const decl = 23.44 * Math.sin(B) * rad;
+  const eot = 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B); // minuty
+  const dst = month >= 4 && month <= 10 ? 1 : 0;
+  const solar = clock - dst + (LON - 15) / 15 + eot / 60;
+  const H = (solar - 12) * 15 * rad, phi = LAT * rad;
+  const alt = Math.asin(Math.sin(phi) * Math.sin(decl) + Math.cos(phi) * Math.cos(decl) * Math.cos(H));
+  const az = Math.atan2(Math.sin(H), Math.cos(H) * Math.sin(phi) - Math.tan(decl) * Math.cos(phi)) + Math.PI; // od severu
+  return { alt, az, v: new THREE.Vector3(Math.cos(alt) * Math.sin(az), Math.sin(alt), -Math.cos(alt) * Math.cos(az)) };
+}
+
+async function init(box) {
+  const canvas = box.querySelector("canvas");
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.05;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
+
+  const scene = new THREE.Scene();
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = 0.35;
+
+  // materiály makety
+  const paper = new THREE.MeshStandardMaterial({ color: 0xf3f1ec, roughness: 0.92 });
+  const paper2 = new THREE.MeshStandardMaterial({ color: 0xe4e1d9, roughness: 0.92 });
+  const glass = new THREE.MeshStandardMaterial({ color: 0x3b4441, roughness: 0.25, metalness: 0.1 });
+  const cork = new THREE.MeshStandardMaterial({ color: 0xc9ad85, roughness: 1 });
+  const balsa = new THREE.MeshStandardMaterial({ color: 0xe2cfae, roughness: 0.85 });
+  const edgeMat = new THREE.LineBasicMaterial({ color: 0x8d8a82, transparent: true, opacity: 0.35 });
+
+  const model = new THREE.Group();
+  scene.add(model);
+  const add = (geo, mat, x, y, z, edges = true) => {
+    const m = new THREE.Mesh(geo, mat);
+    m.position.set(x, y, z);
+    m.castShadow = m.receiveShadow = true;
+    if (edges) m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo, 25), edgeMat));
+    model.add(m);
+    return m;
+  };
+
+  // podložka: korek + vrstevnice svahu (Brno je samý kopec)
+  add(new THREE.BoxGeometry(22, 0.5, 16), cork, 0, -0.25, 0);
+  [[22, 5.5, -5.25, 0.35], [22, 3, -6.5, 0.7]].forEach(([w, d, z, h], i) =>
+    add(new THREE.BoxGeometry(w, h, d), i ? balsa : cork, 0, h / 2, z));
+
+  // hlavní hmota se sedlovou střechou (hřeben východ–západ, velká okna na jih)
+  const L = 11, W = 6.6, eave = 3.1, ridge = 6.3;
+  const prof = new THREE.Shape([new THREE.Vector2(-W / 2, 0), new THREE.Vector2(W / 2, 0), new THREE.Vector2(W / 2, eave), new THREE.Vector2(0, ridge), new THREE.Vector2(-W / 2, eave)]);
+  const houseGeo = new THREE.ExtrudeGeometry(prof, { depth: L, bevelEnabled: false });
+  houseGeo.rotateY(Math.PI / 2);
+  houseGeo.translate(-L / 2, 0, 0);
+  add(houseGeo, paper, -1.5, 0, -0.6);
+  // křídlo s plochou střechou na severovýchodě
+  add(new THREE.BoxGeometry(5.2, 3.0, 4.6), paper2, 5.6, 1.5, -2.6);
+  // okna: jižní prosklení, menší okna jinde
+  const win = (w, h, x, y, z, ry = 0) => { const g = new THREE.BoxGeometry(w, h, 0.08); const m = add(g, glass, x, y, z, false); m.rotation.y = ry; };
+  win(3.2, 2.3, -4.2, 1.25, 2.72); win(2.2, 2.3, 0.6, 1.25, 2.72); win(1.1, 1.2, -1.5, 4.2, 2.72 - 0.0);
+  win(1.2, 1.4, -1.5, 1.4, -3.92); win(1.6, 1.4, 5.6, 1.6, -4.92); win(0.9, 1.4, -7.04, 1.5, -0.6, Math.PI / 2);
+  win(2.6, 2.0, 8.22, 1.3, -2.6, Math.PI / 2);
+  // terasa a pergola z lamel na jih (pruhované stíny)
+  add(new THREE.BoxGeometry(7.6, 0.18, 3.6), balsa, -1.9, 0.09, 4.6);
+  for (const [x, z] of [[-5.5, 6.25], [1.7, 6.25]]) add(new THREE.BoxGeometry(0.16, 2.6, 0.16), paper, x, 1.3, z);
+  add(new THREE.BoxGeometry(7.4, 0.14, 0.16), paper, -1.9, 2.65, 6.25);
+  for (let i = 0; i < 13; i++) add(new THREE.BoxGeometry(0.1, 0.1, 3.4), paper, -5.4 + i * 0.59, 2.76, 4.6);
+  // stromy jako v ateliérové maketě (stylizované, ne realistické)
+  const tree = (x, z, s) => {
+    add(new THREE.CylinderGeometry(0.08 * s, 0.1 * s, 2.2 * s, 8), paper2, x, 1.1 * s, z, false);
+    const c = add(new THREE.IcosahedronGeometry(1.25 * s, 1), paper, x, 2.9 * s, z);
+    c.material = paper; c.geometry.computeVertexNormals();
+  };
+  tree(-8.6, 5.4, 1.05); tree(8.4, 4.6, 0.85); tree(-8.2, -4.3, 1.2); tree(9.2, -6.2, 1.1);
+  // severka
+  const sv = document.createElement("canvas"); sv.width = sv.height = 128;
+  const g = sv.getContext("2d");
+  g.fillStyle = "#3b3a36"; g.beginPath(); g.moveTo(64, 10); g.lineTo(88, 78); g.lineTo(64, 64); g.lineTo(40, 78); g.closePath(); g.fill();
+  g.font = "600 34px Arial, sans-serif"; g.textAlign = "center"; g.fillText("S", 64, 118);
+  const north = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1.6), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sv), transparent: true }));
+  north.rotation.x = -Math.PI / 2; north.position.set(9.6, 0.01, 6.6);
+  model.add(north);
+
+  // stín podložky na „stole“
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.ShadowMaterial({ opacity: 0.18 }));
+  floor.rotation.x = -Math.PI / 2; floor.position.y = -0.5; floor.receiveShadow = true;
+  scene.add(floor);
+
+  // slunce + obloha
+  const sun = new THREE.DirectionalLight(0xffffff, 2.6);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(2048, 2048);
+  sun.shadow.radius = 3;
+  sun.shadow.bias = -0.0004;
+  sun.shadow.normalBias = 0.02;
+  Object.assign(sun.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20, near: 1, far: 90 });
+  scene.add(sun, sun.target);
+  const hemi = new THREE.HemisphereLight(0xdfe8f0, 0xb9a98e, 0.6);
+  scene.add(hemi);
+
+  // kamera a otáčení modelu
+  const cam = new THREE.PerspectiveCamera(32, 1, 0.5, 300);
+  cam.position.set(26, 22, 30);
+  const controls = new OrbitControls(cam, canvas);
+  controls.target.set(0, 1.5, 0);
+  controls.enableDamping = true;
+  controls.enablePan = false;
+  controls.enableZoom = false;
+  controls.minPolarAngle = 0.25;
+  controls.maxPolarAngle = 1.35;
+  controls.addEventListener("start", () => box.classList.add("is-touched"));
+
+  // ovládání
+  const timeIn = box.querySelector("[data-cas]");
+  const out = box.querySelector("[data-vystup]");
+  const dateBtns = [...box.querySelectorAll("[data-datum]")];
+  const play = box.querySelector("[data-prehrat]");
+  let date = [6, 21];
+  const fmt = (h) => `${Math.floor(h)}:${String(Math.round((h % 1) * 60)).padStart(2, "0")}`.replace(/:60$/, ":00");
+  const deg = (r) => Math.round((r * 180) / Math.PI);
+  const DIRS = ["severu", "severovýchodu", "východu", "jihovýchodu", "jihu", "jihozápadu", "západu", "severozápadu"];
+
+  function apply() {
+    const h = +timeIn.value;
+    const s = sunDir(date[0], date[1], h);
+    const up = Math.max(0, Math.sin(s.alt));
+    sun.position.copy(s.v).multiplyScalar(40);
+    sun.intensity = s.alt > 0 ? 0.6 + 2.4 * Math.min(1, up * 2.2) : 0;
+    // nízké slunce je teplejší
+    sun.color.setHSL(0.09, 0.85 * (1 - Math.min(1, up * 2.5)) + 0.05, 0.62 + 0.3 * Math.min(1, up * 2));
+    hemi.intensity = s.alt > 0 ? 0.45 + 0.35 * up : 0.25;
+    hemi.color.set(s.alt > 0 ? 0xdfe8f0 : 0x8f9db4);
+    box.style.setProperty("--den", s.alt > 0 ? Math.min(1, up * 3).toFixed(2) : "0");
+    timeIn.setAttribute("aria-valuetext", fmt(h));
+    out.textContent = s.alt > 0
+      ? `${fmt(h)} · slunce ${deg(s.alt)}° nad obzorem, svítí od ${DIRS[Math.round((deg(s.az) % 360) / 45) % 8]}`
+      : `${fmt(h)} · slunce je pod obzorem`;
+    needs = true;
+  }
+  timeIn.addEventListener("input", apply);
+  dateBtns.forEach((b) => b.addEventListener("click", () => {
+    date = b.dataset.datum.split("-").map(Number);
+    dateBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    apply();
+  }));
+  let anim = null;
+  play.addEventListener("click", () => {
+    if (anim) { anim = null; play.textContent = "Přehrát den"; return; }
+    play.textContent = "Zastavit";
+    const from = 5, to = 21, dur = reduce ? 0 : 9000, t0 = performance.now();
+    if (!dur) { timeIn.value = 12; apply(); play.textContent = "Přehrát den"; return; }
+    anim = (now) => {
+      const p = Math.min(1, (now - t0) / dur);
+      timeIn.value = (from + (to - from) * p).toFixed(2);
+      apply();
+      if (p >= 1) { anim = null; play.textContent = "Přehrát den"; }
+    };
+  });
+
+  function resize() {
+    const w = box.querySelector(".sun-stage").clientWidth, h = box.querySelector(".sun-stage").clientHeight;
+    if (!w || !h) return;
+    renderer.setSize(w, h, false);
+    cam.aspect = w / h;
+    cam.fov = w < 560 ? 30 : 32;
+    cam.position.setLength(w < 560 ? 40 : 45.4);
+    cam.updateProjectionMatrix();
+    needs = true;
+  }
+  let needs = true, visible = false, inView = false;
+  const loop = (now) => {
+    if (!visible) return;
+    requestAnimationFrame(loop);
+    if (anim) anim(now);
+    if (controls.update() || needs) { renderer.render(scene, cam); needs = false; }
+  };
+  controls.addEventListener("change", () => (needs = true));
+  const update = () => {
+    const want = inView && !document.hidden && box.clientWidth > 0;
+    if (want && !visible) { visible = true; requestAnimationFrame(loop); } else if (!want) visible = false;
+  };
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; update(); }, { rootMargin: "100px" }).observe(box);
+  new ResizeObserver(() => { resize(); update(); }).observe(box);
+  document.addEventListener("visibilitychange", update);
+  resize();
+  apply();
+  renderer.render(scene, cam);
+  box.classList.add("is-ready");
+}
+
+</script>
+<script id="ukazka-js">
+(() => {
+  let t; const toast = document.createElement("div");
+  toast.className = "ukazka-toast"; toast.setAttribute("role", "status");
+  document.body.appendChild(toast);
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+    if (!a) return;
+    e.preventDefault();
+    toast.textContent = "Tohle je ukázkový web – firma i kontakt jsou smyšlené, nikam se nevolá ani nepíše.";
+    toast.classList.add("is-on"); clearTimeout(t); t = setTimeout(() => toast.classList.remove("is-on"), 3200);
+  }, true);
+  // pevná (fixed) hlavička webu nesmí pruh překrýt: posune se pod něj, dokud je pruh vidět
+  const pruh = document.querySelector(".ukazka-pruh");
+  const head = [...document.querySelectorAll("header")].find((h) => getComputedStyle(h).position === "fixed");
+  if (pruh && head) {
+    const fix = () => { head.style.top = Math.max(0, pruh.offsetHeight - scrollY) + "px"; };
+    addEventListener("scroll", fix, { passive: true }); addEventListener("resize", fix); fix();
+  }
+})();
+</script>
+</body>
+</html>
